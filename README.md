@@ -163,6 +163,7 @@ Recording, summarising, and following through on what was agreed.
 - **[Circleback](https://circleback.ai/)** — Notes and action items with tight rules about what leaves the meeting. `Paid` `Web` `macOS` `iOS`
 - **[Fathom](https://www.fathom.ai/)** — Free meeting recorder with summaries pushed into the CRM afterwards. `Freemium` `Web` `Windows` `macOS`
 - **[Fireflies](https://fireflies.ai/)** — Joins calls automatically and files transcripts against the right record. `Freemium` `Web` `iOS` `Android` `API` · [alternatives](https://tiorai.com/alternatives/fireflies-ai-alternatives/)
+- **[ReMynd](https://remyndai.com/)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium` `macOS`
 - **[Grain](https://grain.com/)** — Clips the moments from a call that are worth sending to someone else. `Freemium` `Web`
 - **[Granola](https://www.granola.ai/)** — Enhances the notes you typed yourself rather than replacing them. `Freemium` `macOS` `iOS`
 - **[Otter.ai](https://otter.ai/)** — Live transcription with searchable highlights and shared meeting channels. `Freemium` `Web` `iOS` `Android`
